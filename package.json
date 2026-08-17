@@ -1,0 +1,10 @@
+{
+  "name": "kwinci",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Kwinci — AI production partner for Ableton Live. Public architecture snapshot.",
+  "type": "module",
+  "scripts": {
+    "dev": "echo 'This snapshot is not a working Live integration. Apply at https://www.kwinci.com'"
+  }
+}

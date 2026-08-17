@@ -1,0 +1,10 @@
+[project]
+name = "kwinci"
+version = "0.0.0"
+description = "Kwinci — AI production partner for Ableton Live. Public architecture snapshot."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.kwinci.com"
